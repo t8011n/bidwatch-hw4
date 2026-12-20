@@ -1,0 +1,2 @@
+podman pod start bidwatch-pod
+podman run --rm --pod bidwatch-pod --env-file .env -v D:\tproject\bidwatch\state:/app/state bidwatch

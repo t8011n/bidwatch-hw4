@@ -1,0 +1,62 @@
+{
+ "9000000000000101": {
+  "case": "今晚 23:30 結標（已經過了）",
+  "notify": false,
+  "end_time": null,
+  "has_buy_now": null
+ },
+ "9000000000000102": {
+  "case": "10/28(三) 21:30 截標＋直購 500",
+  "notify": true,
+  "end_time": "2026-10-28 21:30",
+  "has_buy_now": true
+ },
+ "9000000000000103": {
+  "case": "下週一晚上八點半",
+  "notify": true,
+  "end_time": "2026-10-26 20:30",
+  "has_buy_now": null
+ },
+ "9000000000000104": {
+  "case": "已全數結標",
+  "notify": false,
+  "end_time": null,
+  "has_buy_now": null
+ },
+ "9000000000000105": {
+  "case": "日期寫成 10.25＋延長規則",
+  "notify": true,
+  "end_time": "2026-10-25 22:00",
+  "has_buy_now": null
+ },
+ "9000000000000106": {
+  "case": "明天早上10點＋無直購價",
+  "notify": true,
+  "end_time": "2026-10-21 10:00",
+  "has_buy_now": false
+ },
+ "9000000000000107": {
+  "case": "只寫週四 21:00",
+  "notify": true,
+  "end_time": "2026-10-22 21:00",
+  "has_buy_now": null
+ },
+ "9000000000000108": {
+  "case": "#競標心得（不是競標）",
+  "notify": false,
+  "end_time": null,
+  "has_buy_now": null
+ },
+ "9000000000000109": {
+  "case": "今晚12點結標",
+  "notify": true,
+  "end_time": "2026-10-21 00:00",
+  "has_buy_now": null
+ },
+ "9000000000000110": {
+  "case": "11/1（日）晚上 9:00＋直購價在留言區",
+  "notify": true,
+  "end_time": "2026-11-01 21:00",
+  "has_buy_now": true
+ }
+}
